@@ -27,7 +27,7 @@ A soft, elegant personal portfolio website built with pure HTML, CSS, and JavaSc
 Settings → Pages → Source: main branch / root → Save
 ```
 
-Live at: `https://YOUR_USERNAME.github.io/portfolio`
+Live at: `https://Apoorva-sh0107.github.io/portfolio`
 
 ## License
 
